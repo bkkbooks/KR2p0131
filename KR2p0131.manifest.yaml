@@ -1,0 +1,36 @@
+canonical_identifier: bkk:krp/KR2p0131/v1
+canonical_location: https://kanripo.org/bkk/KR2p0131/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 江西南昌東吴高荣墓木刺
+  identifiers:
+    krp: KR2p0131
+  tags:
+    kr-categories: KR2p
+  source:
+    repository: tls-texts
+    path: data/tls/KR2p0131.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR2p0131_001.yaml, hash: 'sha256:d286f33d2fe27e65ae73cb0fb5bf7593d849fae897fa61d2510c3f73de7e7ae1'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR2p0131_001.markers.yaml, hash: 'sha256:da008659c4fca7a546fae855ccd4ae8d8c35d07674e525bc5c9ac32043c536be'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR2p0131_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 724
+  label: 散見簡牘合輯江西南昌東高墓木刺木牘
+  type: section
+  level: 1
+hash: sha256:f53e633b0f77160dcd9d97afa989c45868922e56b0a5b2383bc496568f51a1c4
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
